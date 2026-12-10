@@ -1,0 +1,42 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "data",
+      "bom-ref": "guide:security-best-practices",
+      "name": "Security Best Practices"
+    }
+  },
+  "components": [
+    {
+      "type": "file",
+      "bom-ref": "file:LICENSE.md",
+      "name": "LICENSE.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "467bb4f468c21f5144f1c4ae9a660fe9c3c44e6ca34ebc4e2701342030cd11a4"
+        }
+      ]
+    },
+    {
+      "type": "file",
+      "bom-ref": "file:README.md",
+      "name": "README.md",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3b919c03868b98b79c9f272d54e6aa11c59bf21d846292d43311db5687b940c6"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "guide:security-best-practices",
+      "dependsOn": []
+    }
+  ]
+}

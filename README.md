@@ -20,3 +20,14 @@ If you are a computer or security expert, or if you see things that could be imp
 ##The Security Best Practices Guide
 https://github.com/SecurityInnovation/Security-Best-Practices/wiki
 
+## Software bill of materials
+
+[The CycloneDX SBOM](sbom.cdx.json) records the tracked Markdown files on
+`master` and their SHA-256 hashes. This branch contains a guide and its license,
+with no application dependencies. The inventory excludes the SBOM tooling,
+the upstream wiki, and the separate legacy `gh-pages` branch.
+
+Stage changes to the guide before running `python3 scripts/sbom.py`, then stage
+and commit `sbom.cdx.json` with them. Run `python3 scripts/sbom.py --check` to
+verify the inventory. If a change introduces tracked files other than Markdown
+or the SBOM tooling, update the inventory's coverage before merging.
